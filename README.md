@@ -1,6 +1,6 @@
 # AI刀具管理（DeepSeek Harness 插件）
 
-[![Version](https://img.shields.io/badge/version-v0.1.0-blue)](https://github.com/baihui3311/dsh-tooling/tree/v0.1.0)
+[![Version](https://img.shields.io/badge/version-v0.1.3-blue)](https://github.com/baihui3311/dsh-tooling/tree/v0.1.3)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D22.13-339933)](https://nodejs.org/)
 
 > 面向工厂计量/品质现场的刀具全生命周期管理插件（个人版）。数据存本机 SQLite，无需 SQL Server、无需外部网关，断网也能用。
@@ -14,10 +14,10 @@
 在 Harness「插件」→「添加插件」中填写：
 
 ```text
-https://github.com/baihui3311/dsh-tooling.git#v0.1.0
+https://github.com/baihui3311/dsh-tooling.git#v0.1.3
 ```
 
-> 首次安装建议锁 tag；跟随主线可去掉 `#v0.1.0`。其他安装方式见[安装方式怎么选](#安装方式怎么选)。
+> 首次安装建议锁 tag；跟随主线可去掉 `#v0.1.3`。其他安装方式见[安装方式怎么选](#安装方式怎么选)。
 
 ### 2. 首次使用
 
@@ -34,12 +34,12 @@ https://github.com/baihui3311/dsh-tooling.git#v0.1.0
 
 ## 功能模块总览
 
-侧栏共 9 个分组、50 张页面（16 基础资料 + 17 业务页 + 15 报表）。
+侧栏共 9 个分组、52 张页面（16 基础资料 + 21 业务页 + 15 报表）。
 
 | 分组 | 页面数 | 主要内容 |
 |---|---:|---|
 | 基础资料 | 16 | 刀具类型、刀具部件分类、存放库位、刀具组、供应商、客户、车间/部门、生产中心、仓库、人员、计量单位、币别、岗位/角色、点检项目类型、保养项目类型、组织 |
-| 刀具管理 | 3 | 刀具档案、刀具部件档案、刀具备件档案 |
+| 刀具管理 | 5 | 刀具档案、刀具部件档案、刀具备件档案、刀组档案、刀组产品关系 |
 | 点检管理基础资料 | 2 | 刀具点检项目、刀具点检方案 |
 | 点检管理 | 2 | 刀具点检任务单、刀具点检记录 |
 | 保养管理基础资料 | 2 | 刀具保养项目、刀具保养方案 |
@@ -93,7 +93,7 @@ https://github.com/baihui3311/dsh-tooling.git#v0.1.0
    等价写法：`github:baihui3311/dsh-tooling`。锁版本在末尾加 `#` 和 tag / 分支 / commit：
 
    ```
-   https://github.com/baihui3311/dsh-tooling.git#v0.1.0
+   https://github.com/baihui3311/dsh-tooling.git#v0.1.3
    ```
 
 2. 宿主对 git 地址不做包内容预检，整仓交给 pnpm，读的是**仓库根的 `package.json`**——本仓采用「根即插件包」布局正是为此。
