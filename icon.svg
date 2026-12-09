@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- 刀具管理 motif (drill) — 与引擎内联 ToolingIcon 同一图案语言；卡片页图标，侧栏图标由引擎组件渲染。 -->
+  <path d="M4 4h10v6H4z"/><path d="M7 10v4.5a1.5 1.5 0 0 0 3 0V10"/><path d="M8.5 16v4"/><path d="M14 7h6M17 4v6"/>
+</svg>

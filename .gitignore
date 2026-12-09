@@ -1,0 +1,14 @@
+# 凭据与本地数据（发布仓入库黑名单）
+*.db
+*.db-wal
+*.db-shm
+cookie*.txt*
+credential*.txt*
+db.config.json
+*.log
+*.out.txt
+*.har
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
