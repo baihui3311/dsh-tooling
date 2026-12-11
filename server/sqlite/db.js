@@ -33,6 +33,13 @@ function runMigrations(db) {
       db.exec(`pragma user_version = ${ver}`)
       db.exec('COMMIT')
     } catch (e) {
+      // duplicate column：补列型迁移遇已含列的库（全新库 001 已含 / 已手工修过），视为已应用，版本照常推进。
+      // 事务内已成功的前半段 DDL 一并提交保留。
+      if (/duplicate column name/i.test(String((e && e.message) || e))) {
+        try { db.exec('COMMIT') } catch { /* ignore */ }
+        db.exec(`pragma user_version = ${ver}`)
+        continue
+      }
       try { db.exec('ROLLBACK') } catch { /* ignore */ }
       throw e
     }
